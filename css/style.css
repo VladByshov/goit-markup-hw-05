@@ -263,6 +263,7 @@ img {
     flex-wrap: wrap;
     gap: 24px;
     align-items: center;
+    justify-content: center;
 }
 .benefits-svg{
     display:flex;
@@ -431,6 +432,7 @@ img {
     gap: 16px;
 }
 
+
 .social-footer-tittle{
     font-weight: 500;
     font-size: 16px;
@@ -451,6 +453,76 @@ img {
     color: #f4f4fd;
 }
 
+.footer-subscribe{
+    margin-left: 80px;
+}
+.subscribe-tittle{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.subscribe-form{
+    display:  flex;
+    justify-content: center;
+    align-items:  center;
+    gap: 24px;
+}
+.subscribe-field{
+    width: 264px;
+    height: 40px;
+    padding-left: 16px;
+
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 0.04em;
+
+    color: #fff;
+    background-color: transparent;
+
+    border: 1px solid #fff;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+    outline: transparent;
+
+    transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subscribe-field::placeholder{
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 0.04em;
+    color: currentColor;
+}
+
+.subscribe-field:focus{
+    border-color: #31d0aa;
+}
+
+.subscribe-button{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-radius: 4px;
+    padding-block: 8px;
+    padding-inline: 24px;
+    width: 165px;
+    height: 40px;
+}
+
+.subscribe-button:hover,
+.subscribe-button:focus{
+    background-color: #31d0aa;
+}
+
+.subscribe-button-icon{
+    fill: #fff;
+}
+
 #footer .logo span{
     color: #f4f4fd;
 }
@@ -459,3 +531,6 @@ img {
 .social-icon-link-dark:focus{
     background-color: #31d0aa;
 }
+
+/*      FOOTER SECTION      */
+/*      MODAL WINDOW       */

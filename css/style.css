@@ -510,7 +510,7 @@ img {
     border-radius: 4px;
     padding-block: 8px;
     padding-inline: 24px;
-    width: 165px;
+    min-width: 165px;
     height: 40px;
 }
 

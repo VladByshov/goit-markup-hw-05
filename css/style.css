@@ -506,7 +506,6 @@ img {
     display:flex;
     justify-content: center;
     align-items: center;
-    gap: 16px;
     border-radius: 4px;
     padding-block: 8px;
     padding-inline: 24px;
@@ -520,6 +519,7 @@ img {
 }
 
 .subscribe-button-icon{
+    margin-left: 16px;
     fill: #fff;
 }
 

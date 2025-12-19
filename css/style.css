@@ -643,10 +643,8 @@ img {
     display: block;
     width: 360px;
     height: 40px;
-    margin-bottom: 8px;
     padding: 11px 38px;
 
-    font-weight: 500;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #2e2f42;
